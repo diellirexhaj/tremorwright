@@ -1,0 +1,26 @@
+[package]
+name = "tremorwright-app"
+description = "Makes the invisible shaking of machines visible and names the likely cause"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "tremorwright"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.38.1", default-features = false, features = ["accesskit", "clipboard", "default_fonts", "links", "wgpu"] }
+glam = "0.33"
+image = { version = "0.25", default-features = false, features = ["png"] }
+rfd = "0.18"
+tremorwright-doctor = { path = "../doctor" }
+tremorwright-engine = { path = "../engine" }
+tremorwright-machine = { path = "../machine" }
+tremorwright-render = { path = "../render" }
+tremorwright-studio = { path = "../studio" }
+
+[lints]
+workspace = true

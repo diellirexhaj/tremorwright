@@ -1,0 +1,23 @@
+[package]
+name = "tremorwright-render"
+description = "Draws the virtual machine on the graphics card"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+ab_glyph = "0.2"
+bytemuck = { version = "1", features = ["derive"] }
+epaint_default_fonts = "0.38.1"
+glam = "0.33"
+pollster = "0.4"
+tremorwright-machine = { path = "../machine" }
+wgpu = { version = "30.0.2", default-features = false, features = ["std", "wgsl", "vulkan", "dx12", "metal"] }
+
+[dev-dependencies]
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[lints]
+workspace = true

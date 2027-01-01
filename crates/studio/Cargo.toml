@@ -1,0 +1,23 @@
+[package]
+name = "tremorwright-studio"
+description = "Films the virtual machine, trains and tests the diagnosis"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+glam = "0.33"
+rayon = "1"
+tremorwright-doctor = { path = "../doctor" }
+tremorwright-engine = { path = "../engine" }
+tremorwright-machine = { path = "../machine" }
+tremorwright-render = { path = "../render" }
+wgpu = { version = "30.0.2", default-features = false }
+
+[dev-dependencies]
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[lints]
+workspace = true

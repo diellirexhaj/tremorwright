@@ -1,0 +1,15 @@
+[package]
+name = "tremorwright-doctor"
+description = "From measured movement to a named fault with reasons"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+tremorwright-engine = { path = "../engine" }
+
+[lints]
+workspace = true

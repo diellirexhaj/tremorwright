@@ -1,0 +1,16 @@
+[package]
+name = "tremorwright-machine"
+description = "A virtual motor, gearbox and pump: physics with adjustable faults, and every part as a 3D model"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+earcutr = "0.5.0"
+glam = "0.33"
+serde = { version = "1", features = ["derive"] }
+
+[lints]
+workspace = true
