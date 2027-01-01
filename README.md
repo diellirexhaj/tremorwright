@@ -6,6 +6,12 @@
 
 A motor that runs looks as if it stood still. In truth it moves by a few hundredths of a millimetre, and how it moves tells what is wrong with it. Tremorwright measures that movement in an ordinary film, draws it many times larger, and says what it looks like: out of balance, shafts not in line, something loose, a damaged bearing, or resonance.
 
+## Film
+
+<a href="https://github.com/diellirexhaj/tremorwright/blob/main/media/3-machine.mp4"><img src="media/film.jpg" width="720" alt="An old blue motor with a gearbox in a pump room, marked as an AI-generated clip, with a play button"></a>
+
+Click the picture to play it. The first three seconds are an AI-generated clip, made from a picture of this model, and it says so. Everything after that is the 3D model in the program. The clip was never measured.
+
 ## How to use it
 
 1. Download `tremorwright-windows-x64.zip` from the [releases](https://github.com/diellirexhaj/tremorwright/releases), unpack it and start `tremorwright.exe`. The file is not signed, so Windows may show "Windows protected your PC": choose *More info*, then *Run anyway*. An example is open already: a simulated pump with a loose foot.
